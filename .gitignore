@@ -1,0 +1,25 @@
+# macOS system files
+.DS_Store
+
+# NetBeans build folders and output
+/build/
+/nbproject/private/
+/dist/
+/build.xml
+/nbbuild/
+/nbdist/
+/nbactions.xml
+/nb-configuration.xml
+
+# Java class files
+*.class
+
+# Logs
+*.log
+
+# IDE specific files
+*.iml
+*.ipr
+*.iws
+
+
